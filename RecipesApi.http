@@ -1,0 +1,259 @@
+@baseUrl = http://localhost:5220
+
+### Створити рецепт
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Chicken Soup",
+  "status": 0,
+  "batchSize": 10,
+  "loss": 5
+}
+
+### Отримати всі рецепти
+GET {{baseUrl}}/recipes
+
+### Отримати рецепт по ID
+GET {{baseUrl}}/recipes/1
+
+### Фільтрація по name
+GET {{baseUrl}}/recipes?name=chicken
+
+### Фільтрація по status
+GET {{baseUrl}}/recipes?status=0
+
+### Оновити рецепт
+PUT {{baseUrl}}/recipes/1
+Content-Type: application/json
+
+{
+  "name": "Chicken Soup Updated",
+  "status": 1,
+  "batchSize": 20,
+  "loss": 10
+}
+
+### Видалити рецепт
+DELETE {{baseUrl}}/recipes/1
+
+
+### Рецепт 1
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Chicken Soup",
+  "status": 0,
+  "batchSize": 10,
+  "loss": 5
+}
+
+### Рецепт 2
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Beef Stew",
+  "status": 1,
+  "batchSize": 15,
+  "loss": 8
+}
+
+### Рецепт 3
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Tomato Pasta",
+  "status": 2,
+  "batchSize": 20,
+  "loss": 3
+}
+
+### Рецепт 4
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Caesar Salad",
+  "status": 1,
+  "batchSize": 8,
+  "loss": 12
+}
+
+### Рецепт 5
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Mushroom Risotto",
+  "status": 0,
+  "batchSize": 12,
+  "loss": 7
+}
+
+### Рецепт 6
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Greek Salad",
+  "status": 1,
+  "batchSize": 6,
+  "loss": 4
+}
+
+### Рецепт 7
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Beef Burger",
+  "status": 0,
+  "batchSize": 25,
+  "loss": 15
+}
+
+### Рецепт 8
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Chocolate Cake",
+  "status": 2,
+  "batchSize": 5,
+  "loss": 10
+}
+
+### Рецепт 9
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Vegetable Curry",
+  "status": 1,
+  "batchSize": 18,
+  "loss": 6
+}
+
+### Рецепт 10
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Pumpkin Soup",
+  "status": 0,
+  "batchSize": 14,
+  "loss": 9
+}
+
+### Рецепт 11
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Spaghetti Carbonara",
+  "status": 1,
+  "batchSize": 10,
+  "loss": 5
+}
+
+### Рецепт 12
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Fish Tacos",
+  "status": 2,
+  "batchSize": 8,
+  "loss": 11
+}
+
+### Рецепт 13
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Lemon Chicken",
+  "status": 0,
+  "batchSize": 16,
+  "loss": 7
+}
+
+### Рецепт 14
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Potato Wedges",
+  "status": 1,
+  "batchSize": 20,
+  "loss": 3
+}
+
+### Рецепт 15
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Banana Bread",
+  "status": 2,
+  "batchSize": 4,
+  "loss": 8
+}
+
+### Рецепт 16
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Shrimp Stir Fry",
+  "status": 0,
+  "batchSize": 12,
+  "loss": 14
+}
+
+### Рецепт 17
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Apple Pie",
+  "status": 1,
+  "batchSize": 6,
+  "loss": 6
+}
+
+### Рецепт 18
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Onion Soup",
+  "status": 0,
+  "batchSize": 10,
+  "loss": 5
+}
+
+### Рецепт 19
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Chicken Caesar Wrap",
+  "status": 1,
+  "batchSize": 9,
+  "loss": 4
+}
+
+### Рецепт 20
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
+  "name": "Blueberry Muffins",
+  "status": 2,
+  "batchSize": 7,
+  "loss": 9
+}
