@@ -51,4 +51,4 @@ dotnet ef database update
 dotnet run
 ```
 
-Рядок підключення до БД — у `appsettings.json` (для секретів краще використовувати [User Secrets](https://learn.microsoft.com/aspnet/core/security/app-secrets) або змінні середовища).
+
