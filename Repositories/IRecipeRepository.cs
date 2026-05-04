@@ -2,11 +2,12 @@ using RecipesApi.Models;
 
 namespace RecipesApi.Repositories;
 
-public interface IRecipeRepository
+public interface IRecipeRepository : IGenericRepository<Recipe, int>
 {
-    Task<IEnumerable<Recipe>> GetAllAsync(string? name, RecipeStatus? status);
-    Task<Recipe?> GetByIdAsync(int id);
-    Task<Recipe> CreateAsync(Recipe recipe);
-    Task<Recipe?> UpdateAsync(int id, Recipe recipe);
-    Task<bool> DeleteAsync(int id);
+    Task<Recipe?> GetByIdReadOnlyAsync(int id, CancellationToken ct = default);
+
+    Task<IEnumerable<Recipe>> GetFilteredAsync(
+        string? name,
+        RecipeStatus? status,
+        CancellationToken ct = default);
 }

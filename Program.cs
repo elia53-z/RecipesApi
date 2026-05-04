@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using RecipesApi.Database;
 using RecipesApi.Repositories;
 using RecipesApi.Services;
+using RecipesApi.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -25,9 +26,13 @@ builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 builder.Services.AddScoped<IRecipeRepository, RecipeRepository>();
 builder.Services.AddScoped<IRecipeService, RecipeService>();
 
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
+
 var app = builder.Build();
 
 app.UseHttpsRedirection();
+app.UseExceptionHandler();
 app.MapControllers();
 
 app.Run();

@@ -15,13 +15,13 @@ public class RecipeService : IRecipeService
 
     public async Task<IEnumerable<RecipeResponseDto>> GetAllAsync(string? name, RecipeStatus? status)
     {
-        var recipes = await _repository.GetAllAsync(name, status);
+        var recipes = await _repository.GetFilteredAsync(name, status);
         return recipes.Select(ToDto);
     }
 
     public async Task<RecipeResponseDto?> GetByIdAsync(int id)
     {
-        var recipe = await _repository.GetByIdAsync(id);
+        var recipe = await _repository.GetByIdReadOnlyAsync(id);
         return recipe is null ? null : ToDto(recipe);
     }
 
@@ -41,21 +41,25 @@ public class RecipeService : IRecipeService
 
     public async Task<RecipeResponseDto?> UpdateAsync(int id, UpdateRecipeDto dto)
     {
-        var recipe = new Recipe
-        {
-            Name = dto.Name,
-            Status = dto.Status,
-            BatchSize = dto.BatchSize,
-            Loss = dto.Loss
-        };
+        var existing = await _repository.GetByIdAsync(id);
+        if (existing is null) return null;
 
-        var updated = await _repository.UpdateAsync(id, recipe);
-        return updated is null ? null : ToDto(updated);
+        existing.Name = dto.Name;
+        existing.Status = dto.Status;
+        existing.BatchSize = dto.BatchSize;
+        existing.Loss = dto.Loss;
+
+        var updated = await _repository.UpdateAsync(existing);
+        return ToDto(updated);
     }
 
     public async Task<bool> DeleteAsync(int id)
     {
-        return await _repository.DeleteAsync(id);
+        var existing = await _repository.GetByIdAsync(id);
+        if (existing is null) return false;
+
+        await _repository.DeleteAsync(existing);
+        return true;
     }
 
     private static RecipeResponseDto ToDto(Recipe recipe) => new(

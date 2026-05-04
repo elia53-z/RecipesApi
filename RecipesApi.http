@@ -15,7 +15,7 @@ Content-Type: application/json
 GET {{baseUrl}}/recipes
 
 ### Отримати рецепт по ID
-GET {{baseUrl}}/recipes/1
+GET {{baseUrl}}/recipes/5
 
 ### Фільтрація по name
 GET {{baseUrl}}/recipes?name=chicken
@@ -54,13 +54,24 @@ POST {{baseUrl}}/recipes
 Content-Type: application/json
 
 {
+  "name": "Blueberry Muffins",
+  "status": 2,
+  "batchSize": 7,
+  "loss": 9
+}
+
+### Рецепт 3
+POST {{baseUrl}}/recipes
+Content-Type: application/json
+
+{
   "name": "Beef Stew",
   "status": 1,
   "batchSize": 15,
   "loss": 8
 }
 
-### Рецепт 3
+### Рецепт 4
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -71,7 +82,7 @@ Content-Type: application/json
   "loss": 3
 }
 
-### Рецепт 4
+### Рецепт 5
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -82,7 +93,7 @@ Content-Type: application/json
   "loss": 12
 }
 
-### Рецепт 5
+### Рецепт 6
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -93,7 +104,7 @@ Content-Type: application/json
   "loss": 7
 }
 
-### Рецепт 6
+### Рецепт 7
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -104,7 +115,7 @@ Content-Type: application/json
   "loss": 4
 }
 
-### Рецепт 7
+### Рецепт 8
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -115,7 +126,7 @@ Content-Type: application/json
   "loss": 15
 }
 
-### Рецепт 8
+### Рецепт 9
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -126,7 +137,7 @@ Content-Type: application/json
   "loss": 10
 }
 
-### Рецепт 9
+### Рецепт 10
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -137,7 +148,7 @@ Content-Type: application/json
   "loss": 6
 }
 
-### Рецепт 10
+### Рецепт 11
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -148,7 +159,7 @@ Content-Type: application/json
   "loss": 9
 }
 
-### Рецепт 11
+### Рецепт 12
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -159,7 +170,7 @@ Content-Type: application/json
   "loss": 5
 }
 
-### Рецепт 12
+### Рецепт 13
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -170,7 +181,7 @@ Content-Type: application/json
   "loss": 11
 }
 
-### Рецепт 13
+### Рецепт 14
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -181,7 +192,7 @@ Content-Type: application/json
   "loss": 7
 }
 
-### Рецепт 14
+### Рецепт 15
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -192,7 +203,7 @@ Content-Type: application/json
   "loss": 3
 }
 
-### Рецепт 15
+### Рецепт 16
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -203,7 +214,7 @@ Content-Type: application/json
   "loss": 8
 }
 
-### Рецепт 16
+### Рецепт 17
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -214,7 +225,7 @@ Content-Type: application/json
   "loss": 14
 }
 
-### Рецепт 17
+### Рецепт 18
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -225,7 +236,7 @@ Content-Type: application/json
   "loss": 6
 }
 
-### Рецепт 18
+### Рецепт 19
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -236,7 +247,7 @@ Content-Type: application/json
   "loss": 5
 }
 
-### Рецепт 19
+### Рецепт 20
 POST {{baseUrl}}/recipes
 Content-Type: application/json
 
@@ -247,13 +258,3 @@ Content-Type: application/json
   "loss": 4
 }
 
-### Рецепт 20
-POST {{baseUrl}}/recipes
-Content-Type: application/json
-
-{
-  "name": "Blueberry Muffins",
-  "status": 2,
-  "batchSize": 7,
-  "loss": 9
-}
